@@ -18,6 +18,6 @@ def run(action, config, _server):
                      {"audio/mpeg"}, data=ssml.encode(), headers={
                          "Content-Type": "application/ssml+xml",
                          "Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"],
-                         "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3",
+                         "X-Microsoft-OutputFormat": "audio-48khz-96kbitrate-mono-mp3",
                      })
     return {"voice": voice, "format": "mp3", "audio": base64.b64encode(audio).decode()}

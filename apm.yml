@@ -1,6 +1,6 @@
 {
   "name": "courtier-azure-speech",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Client du courtier HTTP pour azure_speech",
   "targets": [
     "codex",
